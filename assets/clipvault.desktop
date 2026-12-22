@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=ClipVault
+Comment=Fast native Linux Clipboard Manager
+Exec=clipvault
+Icon=edit-paste
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=clipboard;history;paste;snippets;ditto;
+StartupWMClass=clipvault
